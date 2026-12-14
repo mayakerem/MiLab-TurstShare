@@ -15,7 +15,7 @@
     "express": "^4.16.4",
     "express4-tedious": "^0.3.0",
     "pg": "^7.11.0",
-    "tedious": "^1.15.0"
+    "tedious": "^20.4.1"
   },
   "main": "app.js",
   "devDependencies": {},
